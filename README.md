@@ -1,12 +1,35 @@
-# Joshua Jarmolych
+<p>
+  <a href="https://joshjarm.github.io/">
+    <picture>
+      <source media="(max-width: 700px)" srcset="./assets/profile/identity-compact.svg">
+      <img src="./assets/profile/identity.svg" width="100%" alt="Joshua Jarmolych. I build software and manage IT systems.">
+    </picture>
+  </a>
+</p>
 
-I build software and manage IT systems. I’m currently building **Fractalite**, a Linux desktop environment that lets you group apps as tabs and zoom between windows.
+<p align="center">
+  <a href="https://joshjarm.github.io/"><picture><source media="(max-width: 480px)" srcset="./assets/profile/portfolio-compact.svg"><img src="./assets/profile/portfolio.svg" alt="Portfolio"></picture></a>
+  <a href="https://joshjarm.github.io/Joshua-Jarmolych-Projects.pdf"><picture><source media="(max-width: 480px)" srcset="./assets/profile/projects-compact.svg"><img src="./assets/profile/projects.svg" alt="Download my projects PDF"></picture></a>
+  <a href="mailto:joshuajarmolych@gmail.com"><picture><source media="(max-width: 480px)" srcset="./assets/profile/contact-compact.svg"><img src="./assets/profile/contact.svg" alt="Email Joshua"></picture></a>
+</p>
 
-[Visit my portfolio](https://joshjarm.github.io/) · [Try Fractalite](https://joshjarm.github.io/#fractalite) · [Download my projects PDF](https://joshjarm.github.io/Joshua-Jarmolych-Projects.pdf)
+I set up my own *World of Warcraft* server at 10 and built my first PC at 12. I’ve spent over five years in healthcare IT and support, and I’m studying **Computer Programming and Analysis**.
 
-## Selected projects
+<p>
+  <a href="https://joshjarm.github.io/#fractalite">
+    <picture>
+      <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile/feature-compact-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/feature-still.svg">
+      <source media="(max-width: 700px)" srcset="./assets/profile/feature-compact.svg">
+      <img src="./assets/profile/feature.svg" width="100%" alt="Try Fractalite, the Linux desktop environment I’m building with Rust, Wayland and Smithay. Group apps as tabs, tile windows and zoom around the workspace.">
+    </picture>
+  </a>
+</p>
 
-- [DriveShelf](https://github.com/joshjarm/driveshelf) tracks the 50+ drives I manage at home, suggests RAID and ZFS layouts and maps disk usage on TrueNAS.
-- [PlasmaQoL](https://github.com/joshjarm/plasmaqol) brings window size presets, custom snap zones and network share management to KDE Plasma.
-- [ScreenAnnex](https://github.com/joshjarm/ScreenAnnex) turns a spare Linux computer into a second display.
-- [BudsCards](https://thunderstore.io/c/rounds/p/BudsCards/BudsCards/) and [BudsMaps](https://thunderstore.io/c/rounds/p/BudsMaps/BudsMaps/) add 20 cards and 21 arenas to ROUNDS. Together they’ve reached 890,000+ downloads.
+<a href="https://github.com/joshjarm/driveshelf"><img align="absmiddle" src="./assets/profile/rack.svg" width="26" alt=""></a>&nbsp; **[DriveShelf](https://github.com/joshjarm/driveshelf)** tracks my 50+ drives, compares RAID and ZFS layouts and maps disk usage on TrueNAS.
+
+<a href="https://github.com/joshjarm/plasmaqol"><img align="absmiddle" src="./assets/profile/zones.svg" width="26" alt=""></a>&nbsp; **[PlasmaQoL](https://github.com/joshjarm/plasmaqol)** adds window resize shortcuts, network share management and custom snap zones to KDE Plasma.
+
+<a href="https://github.com/joshjarm/ScreenAnnex"><img align="absmiddle" src="./assets/profile/screens.svg" width="26" alt=""></a>&nbsp; **[ScreenAnnex](https://github.com/joshjarm/ScreenAnnex)** turns a spare Linux computer into a second monitor over a local network.
+
+<a href="https://joshjarm.github.io/#projects"><img align="absmiddle" src="./assets/profile/game.svg" width="26" alt=""></a>&nbsp; **[BudsCards](https://thunderstore.io/c/rounds/p/BudsCards/BudsCards/) and [BudsMaps](https://thunderstore.io/c/rounds/p/BudsMaps/BudsMaps/)** add 20 cards and 21 arenas to ROUNDS. Together they have **890,000+ downloads**.

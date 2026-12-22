@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Projects PDF" viewBox="0 0 141 39" width="141" height="39">
+<title>Projects PDF</title>
+<rect x="0.5" y="0.5" rx="9" width="140" height="38" fill="#14221c" stroke="#415a46"/>
+ <path d="M10 1V13M5 8L10 13L15 8M2 14V16Q2 18 4 18H16Q18 18 18 16V14" transform="translate(13 10.5) scale(.9)" fill="none" stroke="#bcfc47" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="38" y="25" font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif" font-weight="600" font-size="14.6" fill="#f6f5eb" >Projects PDF</text>
+</svg>
