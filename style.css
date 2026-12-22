@@ -34,6 +34,7 @@ h3 { font-size: clamp(27px, 2.5vw, 34px); letter-spacing: -.01em; }
 /* Hero: the ripple fills the screen, with everything centred on the point it spreads from. */
 .hero { position: relative; isolation: isolate; display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; overflow: clip; text-align: center; color: var(--white); }
 #ripple { position: absolute; inset: 0; z-index: -2; background: var(--black) url(assets/ripple.webp) center / cover; }
+@media (max-aspect-ratio: 3/4) { #ripple { background-image: url(assets/ripple-tall.webp); } }
 #ripple canvas { display: block; position: absolute; inset: 0; }
 /* Shade behind the words, so white text stays readable when the light passes through them. */
 .hero::before { content: ""; position: absolute; z-index: -1; inset: 0; margin: auto; width: max(1500px, 100%); height: min(860px, 100%); background: radial-gradient(closest-side, #000000a8 46%, #0000007a 68%, #0000); }
