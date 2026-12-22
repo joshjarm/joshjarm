@@ -50,7 +50,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: 6px; text-decor
 .btn.ghost { background: #0000008c; color: var(--white); }
 .btn:hover { background: var(--blue); border-color: var(--blue); color: var(--black); }
 #ripple-toggle { align-self: flex-end; min-height: 44px; margin: 0 max(16px, 2vw) 14px; padding: 0 12px; border: 0; background: none; color: var(--white); font: inherit; font-size: 15px; text-shadow: 0 0 10px #000, 0 0 4px #000; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-#ripple-toggle[hidden] { display: none; }
+#ripple-toggle[hidden] { display: block; visibility: hidden; } /* keeps its space, so the text does not jump */
 
 /* The hand: --n runs from -3 to 3. Tilt grows with n, drop grows with n squared.
    The cards run through the ripple's colours, blue to white to amber. --ray is each card's light. */
