@@ -13,7 +13,9 @@
   <a href="mailto:joshuajarmolych@gmail.com"><picture><source media="(max-width: 480px)" srcset="./assets/profile/contact-compact.svg"><img src="./assets/profile/contact.svg" alt="Email Joshua"></picture></a>
 </p>
 
-I set up my own *World of Warcraft* server at 10 and built my first PC at 12. I’ve spent over five years in healthcare IT and support, and I’m studying **Computer Programming and Analysis**.
+I was 10 years old when I set up my own *World of Warcraft* server. Two years later, I built my first PC. I’ve been fascinated by computers ever since.
+
+I’ve spent over five years in healthcare IT and support, and I’m studying **Computer Programming and Analysis**.
 
 <p>
   <a href="https://joshjarm.github.io/#fractalite">
